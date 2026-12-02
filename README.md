@@ -1,4 +1,4 @@
-# ebele-4-reason
+# Ebele Unodinma
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F3A,100:142B49&height=220&section=header&text=EBELE&fontSize=65&fontColor=38BDF8&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20STUDENT&descSize=16&descColor=FFFFFF&descAlignY=58" width="100%" /><!-- ================= ANIMATED INTRO ================= --><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+technology;Building+ideas+through+code;Growing+through+continuous+practice;Founder+of+Techsphere" alt="Typing SVG" /></div>---
 
@@ -24,11 +24,13 @@ Programming Languages
 
 <div align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,linux" /></div>---
 
-GitHub Statistics
+# GitHub Statistics
 
 <div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=ebele-4-reason &show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" alt="GitHub Statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebele-4-reason &layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" alt="Most Used Languages" /></div>---
 
-Connect With Me
+
+
+# Connect With Me
 
 <div align="center"><a href="http://github.com/ebele-4-reason ">
 <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8" />
@@ -38,11 +40,9 @@ Connect With Me
 <img src="https://img.shields.io/badge/Instagram-020617?style=for-the-badge&logo=instagram&logoColor=38BDF8" />
 </a></div>---
 
-Techsphere
+# Techsphere
 
-Building today's knowledge, creating tomorrow's technology.
-
-LEARN. BUILD. GROW. INNOVATE.
+`LEARN. BUILD. GROW. INNOVATE.`
 
 A community focused on helping people explore technology, develop practical skills, collaborate, and grow together.
 
