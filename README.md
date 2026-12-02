@@ -22,11 +22,12 @@ Programming Languages
 
 <div align="center"><img src="https://skillicons.dev/icons?i=python,html,css,js" /></div>Tools & Platforms
 
-<div align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,linux" /></div>---
+<div align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,linux" /></div>
 
-# GitHub Statistics
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=ebele-4-reason &show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" alt="GitHub Statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebele-4-reason &layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" alt="Most Used Languages" /></div>---
+## Developer Roadmap
+
+<div align="center">
 
 
 
@@ -38,7 +39,7 @@ Programming Languages
 <img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
 </a><a href="https://www.instagram.com/ebele_unodinma/">
 <img src="https://img.shields.io/badge/Instagram-020617?style=for-the-badge&logo=instagram&logoColor=38BDF8" />
-</a></div>---
+</a></div>
 
 # Techsphere
 
@@ -46,8 +47,9 @@ Programming Languages
 
 A community focused on helping people explore technology, develop practical skills, collaborate, and grow together.
 
----
+
 
 <div align="center">Exploring ideas. Building solutions. Growing through technology.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:142B49,50:0B1F3A,100:020617&height=110&section=footer" width="100%" /></div>
+<img src="https://capsule-render.vercel.app/api?
+  type=waving&color=0:142B49,50:0B1F3A,100:020617&height=110&section=footer" width="100%" /></div>
