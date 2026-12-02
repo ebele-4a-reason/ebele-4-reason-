@@ -26,7 +26,7 @@ Programming Languages
 
 GitHub Statistics
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" alt="GitHub Statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" alt="Most Used Languages" /></div>---
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=ebele-4-reason &show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" alt="GitHub Statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebele-4-reason &layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF" alt="Most Used Languages" /></div>---
 
 Connect With Me
 
